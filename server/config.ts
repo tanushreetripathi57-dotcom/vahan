@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-const DATA_ROOT = path.resolve(process.env.VAHANKAVACH_DATA_DIR || './data');
+const DATA_ROOT = path.resolve(process.env.DATA_DIR || process.env.VAHANKAVACH_DATA_DIR || './data');
 
 export const PATHS = {
   root: DATA_ROOT,
